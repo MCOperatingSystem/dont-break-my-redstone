@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "dbmr",
+	"version": "${version}",
+	"name": "Don't Break My Redstone",
+	"description": "A Restart Alarm block that gives redstone power for the last minute before the server stops, and chunks that stay loaded for a minute after a player logs off. Players don't need the mod.",
+	"authors": ["Kinggregv2"],
+	"contact": {
+		"sources": "https://github.com/MCOperatingSystem/dont-break-my-redstone"
+	},
+	"license": "GPL-3.0-or-later",
+	"environment": "server",
+	"entrypoints": {
+		"main": ["net.kinggregv.dbmr.Dbmr"]
+	},
+	"mixins": ["dbmr.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "${minecraft}",
+		"java": ">=${java}",
+		"fabric-api": "*"
+	}
+}

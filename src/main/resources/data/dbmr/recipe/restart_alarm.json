@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "redstone",
+	"ingredients": ["minecraft:target", "minecraft:clock"],
+	"result": {
+		"id": "minecraft:target",
+		"count": 1,
+		"components": {
+			"minecraft:item_name": "Restart Alarm",
+			"minecraft:lore": ["Gives redstone power for the last minute before the server stops"],
+			"minecraft:enchantment_glint_override": true,
+			"minecraft:custom_data": {"dbmr_restart_alarm": true}
+		}
+	}
+}

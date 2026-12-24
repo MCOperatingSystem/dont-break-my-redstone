@@ -1,0 +1,10 @@
+{
+	"parent": "minecraft:recipes/root",
+	"criteria": {
+		"has_target": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {"items": [{"items": "minecraft:target"}]}
+		}
+	},
+	"rewards": {"recipes": ["dbmr:restart_alarm"]}
+}
